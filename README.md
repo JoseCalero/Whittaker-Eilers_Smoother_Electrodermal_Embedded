@@ -1,0 +1,2 @@
+# Whittaker-Eilers_Smoother_Electrodermal_Embedded
+Whittaker-Eilers Smoother implementation for lightweight extraction of phasic electrodermal component
